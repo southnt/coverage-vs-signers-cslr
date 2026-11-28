@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.pt
+*.pkl
+*.log
+work_dir/
+software/
+data/isharah1000/
+data/pose/

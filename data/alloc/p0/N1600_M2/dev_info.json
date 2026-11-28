@@ -1,0 +1,702 @@
+[
+ {
+  "signer": "09",
+  "video_id": "09_0008",
+  "gloss_sequence": "انا اسره رقم ثلاث اشخاص",
+  "sentence_id": "0008",
+  "original_info": "09_0008|انا اسره رقم ثلاث اشخاص\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0011",
+  "gloss_sequence": "عمر سن خمسون سن",
+  "sentence_id": "0011",
+  "original_info": "09_0011|عمر سن خمسون سن\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0014",
+  "gloss_sequence": "معرفه هو لغه اشاره",
+  "sentence_id": "0014",
+  "original_info": "09_0014|معرفه هو لغه اشاره\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0016",
+  "gloss_sequence": "هو معرفه ام لغه اشاره",
+  "sentence_id": "0016",
+  "original_info": "09_0016|هو معرفه ام لغه اشاره\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0021",
+  "gloss_sequence": "الان واحد شهر عشر",
+  "sentence_id": "0021",
+  "original_info": "09_0021|الان واحد شهر عشر\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0026",
+  "gloss_sequence": "هو رغبه اكل سوال",
+  "sentence_id": "0026",
+  "original_info": "09_0026|هو رغبه اكل سوال\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0032",
+  "gloss_sequence": "انا رغبه كوب شراء",
+  "sentence_id": "0032",
+  "original_info": "09_0032|انا رغبه كوب شراء\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0035",
+  "gloss_sequence": "رقم معلم مدرسه هو",
+  "sentence_id": "0035",
+  "original_info": "09_0035|رقم معلم مدرسه هو\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0038",
+  "gloss_sequence": "قط صغير تحت طاوله",
+  "sentence_id": "0038",
+  "original_info": "09_0038|قط صغير تحت طاوله\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0044",
+  "gloss_sequence": "صديق انا مدرسه",
+  "sentence_id": "0044",
+  "original_info": "09_0044|صديق انا مدرسه\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0048",
+  "gloss_sequence": "قراءه سوال مكان مدرسه",
+  "sentence_id": "0048",
+  "original_info": "09_0048|قراءه سوال مكان مدرسه\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0049",
+  "gloss_sequence": "طاوله هو سوال",
+  "sentence_id": "0049",
+  "original_info": "09_0049|طاوله هو سوال\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0051",
+  "gloss_sequence": "هو اسم هو",
+  "sentence_id": "0051",
+  "original_info": "09_0051|هو اسم هو\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0052",
+  "gloss_sequence": "اسم هو ولد خلف",
+  "sentence_id": "0052",
+  "original_info": "09_0052|اسم هو ولد خلف\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0057",
+  "gloss_sequence": "يوجد مدرسه يوجد بيع",
+  "sentence_id": "0057",
+  "original_info": "09_0057|يوجد مدرسه يوجد بيع\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0062",
+  "gloss_sequence": "وقت خمس ليل",
+  "sentence_id": "0062",
+  "original_info": "09_0062|وقت خمس ليل\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0070",
+  "gloss_sequence": "لا غدا مطر لا",
+  "sentence_id": "0070",
+  "original_info": "09_0070|لا غدا مطر لا\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0072",
+  "gloss_sequence": "انا شعر قراءه",
+  "sentence_id": "0072",
+  "original_info": "09_0072|انا شعر قراءه\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0074",
+  "gloss_sequence": "انا سعيد مقابله",
+  "sentence_id": "0074",
+  "original_info": "09_0074|انا سعيد مقابله\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0076",
+  "gloss_sequence": "انا حب كره_قدم كثير حب",
+  "sentence_id": "0076",
+  "original_info": "09_0076|انا حب كره_قدم كثير حب\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0077",
+  "gloss_sequence": "سوال هو شراء تفاحه",
+  "sentence_id": "0077",
+  "original_info": "09_0077|سوال هو شراء تفاحه\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0089",
+  "gloss_sequence": "سبب خوف",
+  "sentence_id": "0089",
+  "original_info": "09_0089|سبب خوف\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0105",
+  "gloss_sequence": "انا رغبه تلفاز حاسب خوف",
+  "sentence_id": "0105",
+  "original_info": "09_0105|انا رغبه تلفاز حاسب خوف\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0107",
+  "gloss_sequence": "زهره مطر رغبه",
+  "sentence_id": "0107",
+  "original_info": "09_0107|زهره مطر رغبه\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0114",
+  "gloss_sequence": "هو مساعده",
+  "sentence_id": "0114",
+  "original_info": "09_0114|هو مساعده\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0116",
+  "gloss_sequence": "تاريخ زوج هو ذهاب سينما",
+  "sentence_id": "0116",
+  "original_info": "09_0116|تاريخ زوج هو ذهاب سينما\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0117",
+  "gloss_sequence": "معلم ذهاب مركز صم يوم الاربعاء",
+  "sentence_id": "0117",
+  "original_info": "09_0117|معلم ذهاب مركز صم يوم الاربعاء\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0119",
+  "gloss_sequence": "انا بيتزا سوال لوحه اكل",
+  "sentence_id": "0119",
+  "original_info": "09_0119|انا بيتزا سوال لوحه اكل\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0128",
+  "gloss_sequence": "هو قدره مشاهده نظاره",
+  "sentence_id": "0128",
+  "original_info": "09_0128|هو قدره مشاهده نظاره\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0129",
+  "gloss_sequence": "لاب_توب حاسب مشاهده لاب_توب",
+  "sentence_id": "0129",
+  "original_info": "09_0129|لاب_توب حاسب مشاهده لاب_توب\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0134",
+  "gloss_sequence": "دعوه نداء اكل رغبه تعداد",
+  "sentence_id": "0134",
+  "original_info": "09_0134|دعوه نداء اكل رغبه تعداد\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0135",
+  "gloss_sequence": "الان برد ليل برد",
+  "sentence_id": "0135",
+  "original_info": "09_0135|الان برد ليل برد\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0149",
+  "gloss_sequence": "هو صديق هو معرفه لغه اشاره",
+  "sentence_id": "0149",
+  "original_info": "09_0149|هو صديق هو معرفه لغه اشاره\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0159",
+  "gloss_sequence": "هو حب شوكولاته بسكوت",
+  "sentence_id": "0159",
+  "original_info": "09_0159|هو حب شوكولاته بسكوت\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0162",
+  "gloss_sequence": "انا صديق كتابه",
+  "sentence_id": "0162",
+  "original_info": "09_0162|انا صديق كتابه\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0166",
+  "gloss_sequence": "هو رغبه قهوه شاي رغبه سوال",
+  "sentence_id": "0166",
+  "original_info": "09_0166|هو رغبه قهوه شاي رغبه سوال\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0170",
+  "gloss_sequence": "استفهام غدا صديق لقاء",
+  "sentence_id": "0170",
+  "original_info": "09_0170|استفهام غدا صديق لقاء\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0182",
+  "gloss_sequence": "شوكولاته صحه",
+  "sentence_id": "0182",
+  "original_info": "09_0182|شوكولاته صحه\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0197",
+  "gloss_sequence": "انا حفيد رغبه سباحه بحر",
+  "sentence_id": "0197",
+  "original_info": "09_0197|انا حفيد رغبه سباحه بحر\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0201",
+  "gloss_sequence": "هو هاتف اتصال شرطه",
+  "sentence_id": "0201",
+  "original_info": "09_0201|هو هاتف اتصال شرطه\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0202",
+  "gloss_sequence": "رغبه ساعه تخفيض طياره معاق",
+  "sentence_id": "0202",
+  "original_info": "09_0202|رغبه ساعه تخفيض طياره معاق\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0205",
+  "gloss_sequence": "هو وجوب شرب زياده",
+  "sentence_id": "0205",
+  "original_info": "09_0205|هو وجوب شرب زياده\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0223",
+  "gloss_sequence": "ثلاث قبل",
+  "sentence_id": "0223",
+  "original_info": "09_0223|ثلاث قبل\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0226",
+  "gloss_sequence": "انا ماضي ثلاث اكل سوال",
+  "sentence_id": "0226",
+  "original_info": "09_0226|انا ماضي ثلاث اكل سوال\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0227",
+  "gloss_sequence": "انا رغبه وقت موعد صوره بطن رغبه",
+  "sentence_id": "0227",
+  "original_info": "09_0227|انا رغبه وقت موعد صوره بطن رغبه\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0229",
+  "gloss_sequence": "انا قدره دجاج سمكه",
+  "sentence_id": "0229",
+  "original_info": "09_0229|انا قدره دجاج سمكه\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0239",
+  "gloss_sequence": "مهم بطاقه هويه اخذ صوره",
+  "sentence_id": "0239",
+  "original_info": "09_0239|مهم بطاقه هويه اخذ صوره\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0242",
+  "gloss_sequence": "هو رخصه رسمي واحد ثلاث",
+  "sentence_id": "0242",
+  "original_info": "09_0242|هو رخصه رسمي واحد ثلاث\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0245",
+  "gloss_sequence": "وجوب دفع جواز سفر",
+  "sentence_id": "0245",
+  "original_info": "09_0245|وجوب دفع جواز سفر\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0261",
+  "gloss_sequence": "هاتف هويه ضياع سوال",
+  "sentence_id": "0261",
+  "original_info": "09_0261|هاتف هويه ضياع سوال\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0267",
+  "gloss_sequence": "ماضي",
+  "sentence_id": "0267",
+  "original_info": "09_0267|ماضي\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0273",
+  "gloss_sequence": "ليل خير",
+  "sentence_id": "0273",
+  "original_info": "09_0273|ليل خير\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0281",
+  "gloss_sequence": "هو رخصه سياره هو",
+  "sentence_id": "0281",
+  "original_info": "09_0281|هو رخصه سياره هو\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0283",
+  "gloss_sequence": "ثاني صوره سوال جواز_سفر",
+  "sentence_id": "0283",
+  "original_info": "09_0283|ثاني صوره سوال جواز_سفر\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0287",
+  "gloss_sequence": "سوال هو هاتف مشاهده سوال",
+  "sentence_id": "0287",
+  "original_info": "09_0287|سوال هو هاتف مشاهده سوال\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0298",
+  "gloss_sequence": "هو كتابه تاريخ الان",
+  "sentence_id": "0298",
+  "original_info": "09_0298|هو كتابه تاريخ الان\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0302",
+  "gloss_sequence": "انا حب لون ابيض كره لون اسود",
+  "sentence_id": "0302",
+  "original_info": "09_0302|انا حب لون ابيض كره لون اسود\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0309",
+  "gloss_sequence": "انا اب بيع تصوير",
+  "sentence_id": "0309",
+  "original_info": "09_0309|انا اب بيع تصوير\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0313",
+  "gloss_sequence": "انا حب صلاه",
+  "sentence_id": "0313",
+  "original_info": "09_0313|انا حب صلاه\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0317",
+  "gloss_sequence": "انا اخ زواج الثلاثاء قادم",
+  "sentence_id": "0317",
+  "original_info": "09_0317|انا اخ زواج الثلاثاء قادم\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0328",
+  "gloss_sequence": "انا عمل معلم مدرسه",
+  "sentence_id": "0328",
+  "original_info": "09_0328|انا عمل معلم مدرسه\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0335",
+  "gloss_sequence": "انا فوضى ترتيب غرفه نوم",
+  "sentence_id": "0335",
+  "original_info": "09_0335|انا فوضى ترتيب غرفه نوم\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0351",
+  "gloss_sequence": "ام اب صم",
+  "sentence_id": "0351",
+  "original_info": "09_0351|ام اب صم\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0358",
+  "gloss_sequence": "غسل_يد",
+  "sentence_id": "0358",
+  "original_info": "09_0358|غسل_يد\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0360",
+  "gloss_sequence": "عضل رياضه فائده صحه",
+  "sentence_id": "0360",
+  "original_info": "09_0360|عضل رياضه فائده صحه\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0362",
+  "gloss_sequence": "مدرسه سهل",
+  "sentence_id": "0362",
+  "original_info": "09_0362|مدرسه سهل\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0364",
+  "gloss_sequence": "ولد شخص صعود جبل",
+  "sentence_id": "0364",
+  "original_info": "09_0364|ولد شخص صعود جبل\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0369",
+  "gloss_sequence": "صلاه حلو",
+  "sentence_id": "0369",
+  "original_info": "09_0369|صلاه حلو\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0370",
+  "gloss_sequence": "د مساعده انسان",
+  "sentence_id": "0370",
+  "original_info": "09_0370|د مساعده انسان\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0374",
+  "gloss_sequence": "مدرسه جميل",
+  "sentence_id": "0374",
+  "original_info": "09_0374|مدرسه جميل\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0381",
+  "gloss_sequence": "انا فهم لغه اشاره قليل",
+  "sentence_id": "0381",
+  "original_info": "09_0381|انا فهم لغه اشاره قليل\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0383",
+  "gloss_sequence": "انا سعيد سبب مشاهده",
+  "sentence_id": "0383",
+  "original_info": "09_0383|انا سعيد سبب مشاهده\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0386",
+  "gloss_sequence": "هو شخص ذكي",
+  "sentence_id": "0386",
+  "original_info": "09_0386|هو شخص ذكي\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0387",
+  "gloss_sequence": "هو سوال منزل موقع سوال",
+  "sentence_id": "0387",
+  "original_info": "09_0387|هو سوال منزل موقع سوال\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0396",
+  "gloss_sequence": "هو عمل سوال",
+  "sentence_id": "0396",
+  "original_info": "09_0396|هو عمل سوال\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0398",
+  "gloss_sequence": "استفهام هو صم",
+  "sentence_id": "0398",
+  "original_info": "09_0398|استفهام هو صم\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0399",
+  "gloss_sequence": "استفهام هو زوج",
+  "sentence_id": "0399",
+  "original_info": "09_0399|استفهام هو زوج\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0410",
+  "gloss_sequence": "انا حفيد مع ذهاب قهوه كوفي",
+  "sentence_id": "0410",
+  "original_info": "09_0410|انا حفيد مع ذهاب قهوه كوفي\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0413",
+  "gloss_sequence": "انا ابن ت س م م بطن",
+  "sentence_id": "0413",
+  "original_info": "09_0413|انا ابن ت س م م بطن\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0415",
+  "gloss_sequence": "انا معرفه سبب اختبار",
+  "sentence_id": "0415",
+  "original_info": "09_0415|انا معرفه سبب اختبار\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0423",
+  "gloss_sequence": "انا ابن بنت بطن",
+  "sentence_id": "0423",
+  "original_info": "09_0423|انا ابن بنت بطن\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0426",
+  "gloss_sequence": "انا اخ مع ارنب قصه رمايه",
+  "sentence_id": "0426",
+  "original_info": "09_0426|انا اخ مع ارنب قصه رمايه\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0427",
+  "gloss_sequence": "انتظار اخ بنت جامعه",
+  "sentence_id": "0427",
+  "original_info": "09_0427|انتظار اخ بنت جامعه\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0431",
+  "gloss_sequence": "ذاكره نسيان تذكره طياره",
+  "sentence_id": "0431",
+  "original_info": "09_0431|ذاكره نسيان تذكره طياره\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0436",
+  "gloss_sequence": "انا شراء انا اخ شراء دراجه_ناريه",
+  "sentence_id": "0436",
+  "original_info": "09_0436|انا شراء انا اخ شراء دراجه_ناريه\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0439",
+  "gloss_sequence": "كلب جبل صعود",
+  "sentence_id": "0439",
+  "original_info": "09_0439|كلب جبل صعود\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0444",
+  "gloss_sequence": "استفهام لوحه الثلاثاء مفتوح هو",
+  "sentence_id": "0444",
+  "original_info": "09_0444|استفهام لوحه الثلاثاء مفتوح هو\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0445",
+  "gloss_sequence": "هو ثلج قليل هنا",
+  "sentence_id": "0445",
+  "original_info": "09_0445|هو ثلج قليل هنا\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0451",
+  "gloss_sequence": "هو ملكيه منزل خوف انا",
+  "sentence_id": "0451",
+  "original_info": "09_0451|هو ملكيه منزل خوف انا\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0456",
+  "gloss_sequence": "استفهام بطاقه يوجد",
+  "sentence_id": "0456",
+  "original_info": "09_0456|استفهام بطاقه يوجد\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0458",
+  "gloss_sequence": "انا جد جيد غني",
+  "sentence_id": "0458",
+  "original_info": "09_0458|انا جد جيد غني\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0461",
+  "gloss_sequence": "انا غرفه لون وردي",
+  "sentence_id": "0461",
+  "original_info": "09_0461|انا غرفه لون وردي\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0462",
+  "gloss_sequence": "موقع منزل سوال",
+  "sentence_id": "0462",
+  "original_info": "09_0462|موقع منزل سوال\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0466",
+  "gloss_sequence": "انا طاعه جد",
+  "sentence_id": "0466",
+  "original_info": "09_0466|انا طاعه جد\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0468",
+  "gloss_sequence": "انا غدا منزل ترتيب تنظيف",
+  "sentence_id": "0468",
+  "original_info": "09_0468|انا غدا منزل ترتيب تنظيف\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0469",
+  "gloss_sequence": "استئذان غدا عوده",
+  "sentence_id": "0469",
+  "original_info": "09_0469|استئذان غدا عوده\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0471",
+  "gloss_sequence": "زوج هو شراء كل_يوم الجمعه منزل اعطاء",
+  "sentence_id": "0471",
+  "original_info": "09_0471|زوج هو شراء كل_يوم الجمعه منزل اعطاء\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0491",
+  "gloss_sequence": "انا استفراغ دوخه حمى الان",
+  "sentence_id": "0491",
+  "original_info": "09_0491|انا استفراغ دوخه حمى الان\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0495",
+  "gloss_sequence": "معلم بنت نداء اخ بنت",
+  "sentence_id": "0495",
+  "original_info": "09_0495|معلم بنت نداء اخ بنت\n"
+ },
+ {
+  "signer": "09",
+  "video_id": "09_0498",
+  "gloss_sequence": "انا غسل_يد قبل اكل",
+  "sentence_id": "0498",
+  "original_info": "09_0498|انا غسل_يد قبل اكل\n"
+ }
+]

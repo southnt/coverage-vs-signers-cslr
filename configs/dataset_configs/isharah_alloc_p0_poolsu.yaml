@@ -1,0 +1,3 @@
+dict_path: ./datasets/isharah_alloc/gloss_dict.json
+evaluation_dir: ./evaluation/slr_eval
+evaluation_prefix: isharah_alloc_p0_poolsu-groundtruth
