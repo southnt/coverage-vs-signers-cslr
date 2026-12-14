@@ -1,0 +1,5 @@
+alloc,videos,templates,signers,per_signer_min,per_signer_max,frames,tokens,vocab,bigrams,unseenT_test_oov_tok_pct,unseenT_test_novel_bigram_pct,signers_per_template,pairs_kept_pct
+N1600_M2,1600,800,9,177,178,358312,7725,645,2781,4.82,51.06,{2: 800},100.0
+N1600_M2_ra,1600,800,9,177,178,356766,7720,643,2780,4.82,51.26,{2: 800},24.0
+N1600_M4,1600,400,9,177,178,352196,7654,489,1610,12.32,60.22,{4: 400},100.0
+N1600_M4_ra,1600,400,9,177,178,352150,7658,489,1601,12.32,60.42,{4: 400},49.0

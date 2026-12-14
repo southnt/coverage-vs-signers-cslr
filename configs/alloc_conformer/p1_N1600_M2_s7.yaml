@@ -1,0 +1,64 @@
+# allocation study: partition p1, allocation N1600_M2, seed 7; model: PoseConformer_CTC, setting lr1e-4_drop0.3
+work_dir: ./work_dir/alloc_conformer/p1_N1600_M2_s7/
+device: 0
+phase: train
+save_interval: 1
+random_seed: 7
+eval_interval: 1
+log_interval: 100
+evaluate_tool: sclite
+train_args:
+  fail_on_nonfinite: true
+
+# feeder args
+
+feeder: SkeletonFeeder
+dataset: isharah_alloc_p1
+num_worker: 10
+feeder_args:
+  setting: alloc
+  pose_path: ./data/alloc/pose_isharah1000.pkl
+  info_template: ./data/alloc/p1/N1600_M2/{mode}_info.json
+  labeled_test: True
+  datatype: skeleton
+  split: &split [25, 46, 67, 86]
+  norm_point: [0, 25, 46, 67]
+  used_part: &used_part ['body', 'hand21', 'mouth_8']
+
+# model args
+
+model: PoseConformer_CTC
+model_args:
+  channels: [0, 1]
+  encoder_args:
+    enc_channels: [512, 512, 768, 1024]
+    enc_strides: [1, 2, 2, 1]
+    d_model: 512
+    n_layers: 6
+    n_heads: 8
+    ff_mult: 4
+    dropout: 0.3
+    conv_kernel: 3
+  loss_weights:
+    CTC_contextual: 1.0
+    CTC_local: 1.0
+
+# optim args
+
+batch_size: 4
+test_batch_size: 4
+optimizer_args:
+  base_lr: 0.0001
+  betas: [0.9, 0.98]
+  warmup_epochs: 2
+  clip_grad_norm: 5.0
+  learning_ratio: 1
+  nesterov: false
+  optimizer: AdamW
+  start_epoch: 0
+  step:
+  - 60
+  - 85
+  weight_decay: 0.01
+num_epoch: 100
+weight_average_start: 86
